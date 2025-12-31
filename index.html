@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>أجمل هدية 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="passwordScreen">
+  <h2>🎁 كلمة السر</h2>
+  <input type="password" id="password" placeholder="اكتب الرقم">
+  <button onclick="checkPassword()">دخول</button>
+</div>
+
+<div id="content" class="hidden">
+
+  <audio controls loop>
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <h1>أجمل هدية في حياتي ❤️</h1>
+
+  <p class="message">
+    في الكريسماس ده حبيت أعمل حاجة تفضل موجودة،
+    حاجة شبهك… بسيطة، دافية، وتضحك.
+    كل صورة هنا ليها حكاية،
+    وكل لحظة معاك أحلى من اللي قبلها،
+    ويا رب السنة الجديدة نخلي الذكريات أكتر
+    والرخامة أقل شوية 😄  
+    بحبك.
+  </p>
+
+  <div class="gallery">
+  <img src="images/1.jpg">
+  <img src="images/2.jpg">
+  <img src="images/3.jpg">
+  <img src="images/4.jpg">
+  <img src="images/5.jpg">
+  <img src="images/6.jpg">
+  <img src="images/7.jpg">
+  <img src="images/8.jpg">
+  <img src="images/9.jpg">
+  <img src="images/10.jpg">
+</div>
+
+  <video controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <!-- الزر لتفعيل المفاجأة -->
+  <button onclick="showFinalScene()" class="revealBtn">
+    اضغط هنا عشان تشوفي المفاجأة ❤️
+  </button>
+
+  <!-- الرسالة بعد الفيديو -->
+  <div id="afterVideo" class="hidden">
+
+    <h2 class="nameReveal">مارينا</h2>
+
+    <p class="finalMessage">
+      قبل ما الفيديو ده يخلص،  
+      لازم أقولك حاجة واحدة بس يا مارينا…<br><br>
+
+      أنا تعبت في الموقع ده،  
+      اتلخبطت، غلطت، رجعت أصلّح،  
+      واتعلمت حاجات عمري ما عملتها قبل كده.<br><br>
+
+      مش علشان أنا شاطر،  
+      ولا علشان أعمل حركة وخلاص…<br>
+      علشان إنتِ تستاهلي التعب ده كله.<br><br>
+
+      أبسط حاجة طالعة من القلب  
+      دايمًا بتكون أتعب حاجة.<br><br>
+
+      بحبك يا مارينا ❤️  
+      ومبسوط إني بتعب علشانك.
+    </p>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
